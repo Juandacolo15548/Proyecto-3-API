@@ -24,6 +24,11 @@ def serial(doc):
     return doc
 
 
+@app.get("/")
+def inicio():
+    return {"estado": "API Dann-Alpes funcionando correctamente"}
+
+
 # ============================================================
 # RF1 – Crear reseña
 # POST /resenas
